@@ -47,4 +47,4 @@ General / Kubernetes / Compute Resources / Namespace (Pods)
 Step 10 Delete the Helm chart
 
   helm uninstall [RELEASE_NAME]
-
+..................................................................................
